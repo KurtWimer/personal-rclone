@@ -9,6 +9,7 @@ Drive). The application is for personal use only and is not shared with anyone.
 .
 ├── index.html      # Homepage — states personal use only
 ├── privacy.html    # Privacy policy for the Google application
+├── terms.html      # Terms of service — no license granted except to the owner
 ├── css/
 │   └── style.css   # Styles
 └── README.md
