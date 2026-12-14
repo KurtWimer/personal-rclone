@@ -1,0 +1,221 @@
+/* ===== Personal rclone site — shared styles ===== */
+
+:root {
+  --bg: #0f1117;
+  --bg-alt: #161a23;
+  --surface: #1c2230;
+  --text: #e6e9ef;
+  --text-muted: #9aa4b2;
+  --accent: #4f8cff;
+  --accent-soft: rgba(79, 140, 255, 0.15);
+  --border: #2a3140;
+  --radius: 10px;
+  --max-width: 960px;
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+
+.container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+
+/* ===== Header ===== */
+.site-header {
+  position: sticky;
+  top: 0;
+  background: rgba(15, 17, 23, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--border);
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.85rem 1.25rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  text-decoration: none;
+  color: var(--text);
+  font-weight: 700;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+}
+
+.brand-sub { color: var(--text-muted); font-weight: 400; }
+
+.site-nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+
+.site-nav a {
+  color: var(--text-muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.site-nav a:hover,
+.site-nav a.active { color: var(--accent); }
+
+/* ===== Hero ===== */
+.hero {
+  padding: 4.5rem 0 3.5rem;
+  background:
+    radial-gradient(60rem 20rem at 70% -10%, var(--accent-soft), transparent),
+    var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-small { padding: 3rem 0 2rem; }
+
+.hero h1 {
+  font-size: clamp(1.9rem, 4.5vw, 3rem);
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+.accent { color: var(--accent); }
+
+.lead {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 46rem;
+  margin: 0 0 1.5rem;
+}
+
+.cta-row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
+
+/* ===== Buttons ===== */
+.btn {
+  display: inline-block;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: transform 0.12s ease, opacity 0.12s ease;
+}
+
+.btn:hover { transform: translateY(-1px); opacity: 0.92; }
+
+.btn-primary { background: var(--accent); color: #fff; }
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+/* ===== Sections ===== */
+.section { padding: 3rem 0; }
+
+.section-alt { background: var(--bg-alt); border-block: 1px solid var(--border); }
+
+.section h2 { font-size: 1.6rem; margin: 0 0 1rem; }
+
+/* ===== Cards ===== */
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.25rem;
+}
+
+.card h3 { margin: 0 0 0.5rem; font-size: 1.05rem; }
+
+.card p { margin: 0; color: var(--text-muted); font-size: 0.95rem; }
+
+/* ===== Code blocks ===== */
+.code-block {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+}
+
+.code-block pre { margin: 0; }
+
+.code-block code {
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.9rem;
+  color: #c9d4e3;
+}
+
+/* ===== Prose (privacy policy) ===== */
+.prose h2 {
+  font-size: 1.25rem;
+  margin: 2rem 0 0.5rem;
+  padding-top: 0.5rem;
+}
+
+.prose h2:first-child { margin-top: 0; }
+
+.prose ul { padding-left: 1.25rem; }
+
+.prose li { margin-bottom: 0.4rem; }
+
+.prose a { color: var(--accent); }
+
+/* ===== Footer ===== */
+.site-footer {
+  border-top: 1px solid var(--border);
+  padding: 1.5rem 0;
+  margin-top: 2rem;
+  background: var(--bg-alt);
+}
+
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+.footer-inner nav { display: flex; gap: 1rem; }
+
+.footer-inner a { color: var(--text-muted); text-decoration: none; }
+
+.footer-inner a:hover { color: var(--accent); }
+
+@media (max-width: 600px) {
+  .hero { padding: 3rem 0 2.5rem; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+}
