@@ -1,13 +1,14 @@
 # personal-rclone
 
-A single-page privacy policy for a personal Google application (a personal rclone instance
-accessing Google Drive). The application is for personal use only and is not shared with anyone.
+A small site for a personal Google application (a personal rclone instance accessing Google
+Drive). The application is for personal use only and is not shared with anyone.
 
 ## Structure
 
 ```
 .
-├── index.html      # Privacy policy (the only page)
+├── index.html      # Homepage — states personal use only
+├── privacy.html    # Privacy policy for the Google application
 ├── css/
 │   └── style.css   # Styles
 └── README.md
@@ -19,11 +20,11 @@ https://kurtwimer.github.io/personal-rclone/
 
 ## Updating
 
-Edit `index.html` and push:
+Edit the files and push:
 
 ```bash
 git add .
-git commit -m "Update privacy policy"
+git commit -m "Update site"
 git push
 ```
 
