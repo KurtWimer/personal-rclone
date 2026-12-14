@@ -1,54 +1,35 @@
-# rclone-github-pages
+# personal-rclone
 
-A personal GitHub Pages site describing my rclone setup, with a homepage and privacy policy.
+A single-page privacy policy for a personal Google application (a personal rclone instance
+accessing Google Drive). The application is for personal use only and is not shared with anyone.
 
 ## Structure
 
 ```
 .
-├── index.html      # Homepage
-├── privacy.html    # Privacy policy
+├── index.html      # Privacy policy (the only page)
 ├── css/
-│   └── style.css   # Shared styles
+│   └── style.css   # Styles
 └── README.md
 ```
 
-## Deploying to GitHub Pages
+## Live site
 
-### Option A — User/Organization site (username.github.io)
+https://kurtwimer.github.io/personal-rclone/
 
-1. Create a repository named `<your-username>.github.io` on GitHub.
-2. Push these files to the `main` branch:
+## Updating
 
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial site"
-   git branch -M main
-   git remote add origin git@github.com:<your-username>/<your-username>.github.io.git
-   git push -u origin main
-   ```
-
-3. The site will be live at `https://<your-username>.github.io` within a minute or two.
-
-### Option B — Project site (username.github.io/repo-name)
-
-1. Create any repository, e.g. `rclone-github-pages`.
-2. Push these files to the `main` branch.
-3. In the repo: **Settings → Pages → Source: Deploy from a branch → Branch: `main` / root**.
-4. The site will be live at `https://<your-username>.github.io/rclone-github-pages`.
-
-## Local preview
-
-Open `index.html` directly in a browser, or serve locally:
+Edit `index.html` and push:
 
 ```bash
-python3 -m http.server 8080
-# then visit http://localhost:8080
+git add .
+git commit -m "Update privacy policy"
+git push
 ```
+
+GitHub Pages redeploys automatically within a minute or two.
 
 ## Notes
 
-- The site is static HTML/CSS only — no build step, no JavaScript dependencies.
-- The privacy policy states that no analytics or cookies are used; keep it that way if you extend the site.
-- This project is not affiliated with the official rclone project (https://rclone.org).
+- The site contains no contact information, no analytics, and no cookies.
+- This project is not affiliated with Google or the rclone project (https://rclone.org).

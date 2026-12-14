@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal rclone setup — sync, mount, and manage cloud storage from the command line.">
-  <title>Rclone — Personal Cloud Storage Toolkit</title>
+  <meta name="description" content="Privacy policy for the Personal rclone Google application — personal use only.">
+  <title>Privacy Policy — Personal rclone Google Application</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -12,104 +12,68 @@
     <div class="container header-inner">
       <a href="index.html" class="brand">
         <span class="brand-mark">R</span>
-        <span class="brand-name">rclone<span class="brand-sub"> · personal setup</span></span>
+        <span class="brand-name">Personal rclone<span class="brand-sub"> · Google application</span></span>
       </a>
-      <nav class="site-nav">
-        <a href="index.html" class="active">Home</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://rclone.org" target="_blank" rel="noopener">rclone.org ↗</a>
-      </nav>
     </div>
   </header>
 
   <main>
-    <section class="hero">
+    <section class="hero hero-small">
       <div class="container">
-        <h1>Sync. Mount. Manage.<br><span class="accent">Your cloud storage, your way.</span></h1>
-        <p class="lead">
-          This is my personal workspace for <strong>rclone</strong> — the command-line program
-          that syncs files to and from cloud storage. Here you'll find how I use it,
-          the remotes I connect, and the policies that govern my data.
-        </p>
-        <div class="cta-row">
-          <a href="#usage" class="btn btn-primary">How I use it</a>
-          <a href="privacy.html" class="btn btn-secondary">Privacy Policy</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="usage" class="section">
-      <div class="container">
-        <h2>What is rclone?</h2>
-        <p>
-          rclone is a free, open-source command-line tool for cloud storage. It syncs files
-          between local disks and cloud providers, mounts remote storage as a local drive,
-          and transfers data between cloud providers — all with encryption, checksums, and
-          resumable transfers built in.
-        </p>
-
-        <div class="card-grid">
-          <article class="card">
-            <h3>🔄 Sync</h3>
-            <p>Keep folders in sync between my machine and cloud providers like Google Drive, Dropbox, S3, and Backblaze B2.</p>
-          </article>
-          <article class="card">
-            <h3>📁 Mount</h3>
-            <p>Mount remote storage as a local filesystem so I can browse and stream files without downloading them first.</p>
-          </article>
-          <article class="card">
-            <h3>🔒 Encrypt</h3>
-            <p>Apply client-side encryption to sensitive files before they leave my machine, using my own encryption keys.</p>
-          </article>
-          <article class="card">
-            <h3>🚚 Migrate</h3>
-            <p>Move data between cloud providers directly, without routing everything through my local machine.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section section-alt">
-      <div class="container">
-        <h2>Typical commands I use</h2>
-        <p>Examples of the kind of commands I run in my personal setup:</p>
-        <div class="code-block">
-          <pre><code># List configured remotes
-rclone listremotes
-
-# Sync a local folder to cloud storage
-rclone sync ~/Documents gdrive:Documents --progress
-
-# Mount a remote as a local drive
-rclone mount gdrive: ~/mnt/gdrive --vfs-cache-mode writes
-
-# Copy between two cloud providers
-rclone copy b2:backup gdrive:backup --transfers 4</code></pre>
-        </div>
+        <h1>Privacy Policy</h1>
+        <p class="lead">Last updated: December 14, 2026</p>
       </div>
     </section>
 
     <section class="section">
-      <div class="container">
-        <h2>My data &amp; privacy</h2>
+      <div class="container prose">
+        <h2>The application</h2>
         <p>
-          This site is a personal project. It does not collect personal data, run analytics,
-          or set tracking cookies. For full details on how I handle data in my rclone setup,
-          please read the privacy policy.
+          This privacy policy covers the <strong>Personal rclone</strong> application — a personal
+          instance of rclone, an open-source command-line tool for syncing files with cloud storage,
+          configured to access Google Drive through the Google Drive API.
         </p>
-        <a href="privacy.html" class="btn btn-primary">Read the Privacy Policy</a>
+
+        <h2>Personal use only</h2>
+        <p>
+          This application is used solely by its owner. It is not shared with, distributed to, or
+          accessible by anyone else. There are no other users, no accounts, and no public access.
+        </p>
+
+        <h2>Data accessed</h2>
+        <p>
+          The application accesses the owner's own Google Drive files as needed to perform file
+          synchronization operations (listing, reading, writing, and deleting files within the
+          owner's Drive). It requests only the Google Drive API scopes required for these operations.
+        </p>
+
+        <h2>How data is handled</h2>
+        <ul>
+          <li>All data remains between the owner's local machine and the owner's own Google Drive account.</li>
+          <li>No data is transmitted to any third party, server, or analytics service.</li>
+          <li>No data is collected, stored, sold, or shared.</li>
+          <li>The application does not use cookies or tracking.</li>
+        </ul>
+
+        <h2>Data retention and deletion</h2>
+        <p>
+          The owner controls all data. Files can be deleted at any time from Google Drive, and the
+          application's access can be revoked at any time from the owner's Google Account security
+          settings.
+        </p>
+
+        <h2>Changes to this policy</h2>
+        <p>
+          If this policy changes, the updated version will be posted on this page with a revised
+          "Last updated" date.
+        </p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <p>Personal rclone project · Not affiliated with the rclone project.</p>
-      <nav>
-        <a href="index.html">Home</a>
-        <a href="privacy.html">Privacy Policy</a>
-        <a href="https://rclone.org" target="_blank" rel="noopener">rclone.org</a>
-      </nav>
+      <p>Personal use only · Not affiliated with Google or the rclone project.</p>
     </div>
   </footer>
 </body>
